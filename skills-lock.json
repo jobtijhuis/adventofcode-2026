@@ -1,0 +1,33 @@
+{
+  "skills": {
+    "mojo-gpu-fundamentals": {
+      "commit": "67c90131e0fecec54add19e7a1952d37509c6bf9",
+      "computedHash": "b6cfac11262ac92a3696319429a05795ef610c75f4ebb7d9562a70006d81d9cc",
+      "skillPath": "mojo-gpu-fundamentals/SKILL.md",
+      "source": "modular/skills",
+      "sourceType": "github"
+    },
+    "mojo-python-interop": {
+      "commit": "67c90131e0fecec54add19e7a1952d37509c6bf9",
+      "computedHash": "2d56b4e3e64ac1bc4fe6edec1292475772a56a490a5051cfa62839bd2e5eb6eb",
+      "skillPath": "mojo-python-interop/SKILL.md",
+      "source": "modular/skills",
+      "sourceType": "github"
+    },
+    "mojo-syntax": {
+      "commit": "67c90131e0fecec54add19e7a1952d37509c6bf9",
+      "computedHash": "7a2c2f184e22a5f823bdbfd06d204719a0bdaed681f95c7078de578ed8bb100a",
+      "skillPath": "mojo-syntax/SKILL.md",
+      "source": "modular/skills",
+      "sourceType": "github"
+    },
+    "new-modular-project": {
+      "commit": "67c90131e0fecec54add19e7a1952d37509c6bf9",
+      "computedHash": "2ea3c77a6938b4f92d41fc0f64f33f8f787538bb39484bf66c4f433e5494f6bb",
+      "skillPath": "new-modular-project/SKILL.md",
+      "source": "modular/skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
